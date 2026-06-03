@@ -4,7 +4,7 @@ import threading
 
 # 🎀 Window
 root = tk.Tk()
-root.title("✨ Calculator ✨")
+root.title("✨ Cute Calculator ✨")
 root.geometry("420x620")
 
 # 🌙 Theme state
@@ -28,7 +28,7 @@ dark_theme = {
 current_theme = light_theme
 
 # 💖 Title
-title = tk.Label(root, text="Calculator 💖",
+title = tk.Label(root, text="Cute Calculator 💖",
                  font=("Comic Sans MS", 18, "bold"))
 title.pack(pady=8)
 
