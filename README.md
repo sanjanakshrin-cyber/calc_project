@@ -1,59 +1,106 @@
-# 🧮 Calculator Project
+# 💖 Smart Calculator
 
-A simple Python-based calculator that performs basic arithmetic operations. This project was built to practice core programming concepts like functions, user input handling, and conditional logic.
+A Python-based calculator project featuring both a basic command-line version and an advanced GUI version built using Tkinter.
+
+The GUI version includes sound effects, a dark/light theme toggle, and a clean modern interface for an enhanced user experience.
+
+---
+
+## 🖼 Preview
+
+![Calculator UI Light](ss_light_calc.png)
+![Calculator UI Dark](ss_dark_calc.png)
 
 ---
 
 ## ✨ Features
 
-* Addition
-* Subtraction
-* Multiplication
-* Division
-* User-friendly input system
-* Handles basic calculations efficiently
+### 🔢 Basic Calculator (CLI)
+
+* Performs addition, subtraction, multiplication, and division
+* Simple and efficient command-line interface
+
+### 💻 GUI Calculator (Tkinter)
+
+* 🎨 Beautiful and user-friendly interface
+* 🌙 Dark / Light mode toggle
+* 🔊 Button click sound effects
+* 📜 Calculation history display
+* 🧠 Safe expression evaluation
+* ✨ Button animations and hover effects
 
 ---
 
 ## 🚀 How to Run
 
-1. Make sure Python is installed on your system
-2. Clone this repository:
+### 1. Clone the repository
 
-   ```
-   git clone https://github.com/sanjanakshrin-cyber/calc_project.git
-   ```
-3. Navigate to the project folder:
+```bash
+git clone https://github.com/your-username/smart-calculator.git
+cd smart-calculator
+```
 
-   ```
-   cd calc_project
-   ```
-4. Run the program:
+### 2. Install dependencies
 
-   ```
-   python calculator.py
-   ```
+```bash
+pip install playsound
+```
 
----
+### 3. Run the programs
 
-## 🛠️ Tech Used
+#### ▶ Run basic version
 
-* Python
+```bash
+python calculator.py
+```
 
----
+#### ▶ Run GUI version
 
-## 📌 Future Improvements
-
-* Add a graphical user interface (GUI)
-* Improve input validation
-* Add more advanced operations (power, square root, etc.)
+```bash
+python calculator_gui.py
+```
 
 ---
 
-## 🙌 Author
+## 📂 Project Structure
 
-* Sanjana
+```
+smart_calculator/
+│
+├── calculator.py          # Basic CLI calculator
+├── calculator_gui.py      # GUI calculator with advanced features
+├── click.mp3              # Sound effect for button clicks
+├── ss_light_calc.png      # Light theme preview image
+├── ss_dark_calc.png       # Dark theme preview image
+└── README.md              # Project documentation
+```
 
 ---
 
-⭐ If you like this project, feel free to star the repo!
+## 🛠 Technologies Used
+
+* Python 🐍
+* Tkinter (GUI)
+* playsound (Audio effects)
+
+---
+
+## 🌟 Future Improvements
+
+* Keyboard input support
+* Scientific calculator functions
+* Better animations and UI enhancements
+* Packaging as a desktop app
+
+---
+
+## 👩‍💻 Author
+
+T Sanjana Kshrin
+
+---
+
+## 💫 Note
+
+This project was created as part of learning Python and GUI development.
+The GUI version represents an improved version with enhanced features and user experience.
